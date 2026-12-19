@@ -21,14 +21,14 @@ This project follows a complete data science lifecycle—from raw data collectio
 
 | File | Description |
 | :--- | :--- |
-| `Complete the Data Collection API Lab.ipynb` | Retrieves and structures Falcon 9 launch data via the SpaceX REST API. |
-| `Complete the Data Collection with Web Scraping lab.ipynb` | Scrapes historical launch tables from Wikipedia and exports clean CSV data. |
-| `Data Wrangling.ipynb` | Handles missing values, data filtering, and binary target label creation. |
-| `Complete the EDA with SQL.ipynb` | Executes SQL queries to explore payload, booster, and landing outcome patterns. |
-| `EDA with Visualization.ipynb` | Performs visual exploratory analysis and prepares one-hot encoded features. |
-| `Interactive Visual Analytics with Folium lab.ipynb` | Creates interactive geospatial maps of launch sites and success/failure markers. |
-| `Build an Interactive Dashboard with Plotly Dash.py` | Python script running an interactive Plotly Dash web app for payload and site analytics. |
-| `Complete the Machine Learning Prediction lab.ipynb` | Builds, tunes, and compares classification models (Logistic Regression, SVM, Decision Tree, KNN). |
+| `01_data_collection_api.ipynb` | Retrieves and structures Falcon 9 launch data via the SpaceX REST API. |
+| `02_data_collection_web_scraping.ipynb` | Scrapes historical launch tables from Wikipedia and exports clean CSV data. |
+| `03_data_wrangling.ipynb` | Handles missing values, data filtering, and binary target label creation. |
+| `04_eda_sql.ipynb` | Executes SQL queries to explore payload, booster, and landing outcome patterns. |
+| `05_eda_visualization.ipynb` | Performs visual exploratory analysis and prepares one-hot encoded features. |
+| `06_geospatial_analytics_folium.ipynb` | Creates interactive geospatial maps of launch sites and success/failure markers. |
+| `07_interactive_dashboard_dash.py` | Python script running an interactive Plotly Dash web app for payload and site analytics. |
+| `08_machine_learning_prediction.ipynb` | Builds, tunes, and compares classification models (Logistic Regression, SVM, Decision Tree, KNN). |
 
 ---
 
@@ -46,5 +46,5 @@ This project follows a complete data science lifecycle—from raw data collectio
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/tfuyappinbout/SpaceX-Falcon9-Landing-Prediction.git](https://github.com/tfuyappinbout/SpaceX-Falcon9-Landing-Prediction.git)
+   git clone [https://github.com/chrisantonyshijods/SpaceX-Falcon9-Landing-Prediction.git](https://github.com/chrisantonyshijods/SpaceX-Falcon9-Landing-Prediction.git)
    cd SpaceX-Falcon9-Landing-Prediction
