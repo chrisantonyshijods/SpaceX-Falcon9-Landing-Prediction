@@ -73,7 +73,7 @@ There are two standalone dashboards built on the same data and the same logic. T
 - **3D model comparison**: cross-validated and test accuracy of the four classifiers
 - **Landing estimator**: enter a payload, launch site and booster version and get the landing rate of the 7 most similar launches in the dataset (a nearest-neighbour lookup, not the tuned notebook model)
 
-### `07_interactive_dashboard_dash.py` — Contour style
+### `07_interactive_dashboard_dash_v1.py` — Contour style
 
 A near-black page with a single orange accent. A scroll-driven 3D terrain of iso-lines sits behind everything, and a line-art Falcon 9 lands on its summit as you scroll.
 
@@ -81,7 +81,7 @@ A near-black page with a single orange accent. A scroll-driven 3D terrain of iso
 - Three layer switches (landing rate, heavy lift, modern boosters) that redraw the terrain and re-rank the launch sites
 - A 3D landing-rate terrain (flight number × payload) and notebook charts: launches by orbit and landing outcomes
 
-### `07_dashboard_prompt3_kai.py` — Kai style
+### `07_interactive_dashboard_dash_v2.py` — Kai style
 
 A dark chrome-and-lime page built around 3D figures.
 
@@ -131,13 +131,13 @@ pip install dash pandas plotly numpy
 
 ```bash
 # Contour style
-python 07_interactive_dashboard_dash.py
+python 07_interactive_dashboard_dash_v1.py
 
 # Kai style
-python 07_dashboard_prompt3_kai.py
+python 07_interactive_dashboard_dash_v2.py
 ```
 
-On Windows, if `python` is not recognised, use `py` instead (for example `py 07_interactive_dashboard_dash.py`).
+On Windows, if `python` is not recognised, use `py` instead (for example `07_interactive_dashboard_dash_v1.py`).
 
 Then open **http://127.0.0.1:8050** in your browser. Press `Ctrl+C` in the terminal to stop the server.
 
@@ -178,8 +178,8 @@ jupyter notebook
 | `04_eda_sql.ipynb` | SQL queries on payload, booster, mission and landing outcome patterns. |
 | `05_eda_visualization.ipynb` | Visual exploratory analysis and one-hot encoded features. |
 | `06_geospatial_analytics_folium.ipynb` | Interactive geospatial maps of launch sites with success and failure markers. |
-| `07_interactive_dashboard_dash.py` | Contour-style Plotly Dash dashboard. |
-| `07_dashboard_prompt3_kai.py` | Kai-style Plotly Dash dashboard. |
+| `07_interactive_dashboard_dash_v1.py` | Contour-style Plotly Dash dashboard. |
+| `07_interactive_dashboard_dash_v2.py` | Kai-style Plotly Dash dashboard. |
 | `08_machine_learning_prediction.ipynb` | Builds, tunes and compares the four classification models. |
 | `spacex_launch_dash.csv` | Launch data used by both dashboards. |
 
