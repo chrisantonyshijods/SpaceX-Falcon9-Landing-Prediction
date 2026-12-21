@@ -11,8 +11,8 @@ The project runs the full data science lifecycle: data collection, wrangling, SQ
 - **90 Falcon 9 launches** collected from the SpaceX REST API and Wikipedia and wrangled into one table. **66.7%** of them landed.
 - **Four classifiers** (Logistic Regression, SVM, Decision Tree, KNN) tuned with 10-fold `GridSearchCV`. The decision tree has the best cross-validated accuracy (**87.7%**). All four score **83.3%** on the 18 held-out launches.
 - **Two interactive Dash dashboards**, both with 3D charts and a landing estimator:
-  - a scroll-driven 3D terrain page where a line-art booster lands on a summit (`07_interactive_dashboard_dash.py`)
-  - a dark chrome-and-lime page with a 3D rocket, planets and case studies (`07_dashboard_prompt3_kai.py`)
+  - a scroll-driven 3D terrain page where a line-art booster lands on a summit (`07_interactive_dashboard_dash_v1.py`)
+  - a dark chrome-and-lime page with a 3D rocket, planets and case studies (`07_interactive_dashboard_dash_v2.py`)
 
 ---
 
@@ -26,7 +26,7 @@ The project runs the full data science lifecycle: data collection, wrangling, SQ
 | 4. EDA with SQL | SQLite queries over the launch table: sites, payloads, boosters, mission and landing outcomes. | `04_eda_sql.ipynb` |
 | 5. EDA with visualization | Payload, orbit, launch site and flight number against landing outcome; categorical features one-hot encoded. | `05_eda_visualization.ipynb` |
 | 6. Geospatial analytics | Folium maps of the launch sites with green and red markers for landed and failed launches, plus proximity to coastline, railway, highway and city. | `06_geospatial_analytics_folium.ipynb` |
-| 7. Interactive dashboards | Plotly Dash apps with site and payload filters, pie, scatter and 3D charts, and a landing estimator. | `07_interactive_dashboard_dash.py`, `07_dashboard_prompt3_kai.py` |
+| 7. Interactive dashboards | Plotly Dash apps with site and payload filters, pie, scatter and 3D charts, and a landing estimator. | `07_interactive_dashboard_dash_v1.py`, `07_interactive_dashboard_dash_v2.py` |
 | 8. Machine learning | Four classifiers scaled, split 80/20 (fixed seed), tuned with `GridSearchCV` (10 folds) and compared on held-out launches. | `08_machine_learning_prediction.ipynb` |
 
 ---
